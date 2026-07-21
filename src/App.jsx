@@ -26,10 +26,10 @@ export default function App() {
   ]);
 
   return (
-    <div className="min-h-screen bg-[#030712] text-slate-200 selection:bg-brand-primary/30 selection:text-white antialiased overflow-x-hidden flex flex-col w-full">
+    <div className="bg-[#030712] text-slate-200 selection:bg-brand-primary/30 selection:text-white antialiased overflow-x-hidden w-full">
       <Navbar />
       
-      <main className="flex-grow flex flex-col gap-16 w-full">
+      <main className="w-full flex flex-col gap-16">
         <Hero analyticsData={analyticsData} />
         <Features featuresList={featuresList} />
         <About />

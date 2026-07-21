@@ -33,11 +33,11 @@ export default function ChatTerminal({ messages, setMessages, isTyping, setIsTyp
   };
 
   return (
-    <div className="border-t border-slate-900/80 pt-6 mt-2 flex flex-col h-[350px]">
-      <div className="text-xs font-mono text-slate-500 uppercase tracking-widest mb-3 flex items-center justify-between">
-        <span>Interactive Query Terminal</span>
+    <div className="bg-[#070b19] border border-slate-700/60 shadow-xl rounded-2xl p-5 sm:p-6 mt-6 flex flex-col h-[380px]">
+      <div className="text-xs font-mono text-slate-400 uppercase tracking-widest mb-4 flex items-center justify-between border-b border-slate-800/80 pb-3">
+        <span className="font-semibold text-slate-300">Interactive Query Terminal</span>
         <span className="flex items-center gap-1.5 text-emerald-400 font-normal">
-          <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
           Connected
         </span>
       </div>
@@ -48,8 +48,8 @@ export default function ChatTerminal({ messages, setMessages, isTyping, setIsTyp
           <div key={msg.id} className={`flex w-full ${msg.isBot ? 'justify-start' : 'justify-end'}`}>
             <div className={`max-w-[80%] px-4 py-2.5 rounded-2xl text-sm leading-relaxed border ${
               msg.isBot 
-                ? 'bg-[#0c122c] border-slate-800/80 text-slate-300 rounded-tl-none' 
-                : 'bg-gradient-to-r from-brand-primary to-violet-600 border-brand-primary/20 text-white rounded-tr-none'
+                ? 'bg-[#0c122c] border-slate-700/60 text-slate-300 rounded-tl-none shadow-sm' 
+                : 'bg-gradient-to-r from-brand-primary to-violet-600 border-brand-primary/20 text-white rounded-tr-none shadow-md'
             }`}>
               {msg.text}
             </div>
@@ -58,7 +58,7 @@ export default function ChatTerminal({ messages, setMessages, isTyping, setIsTyp
         
         {isTyping && (
           <div className="flex justify-start">
-            <div className="bg-[#0c122c] border border-slate-800/80 text-slate-500 px-4 py-2 rounded-2xl rounded-tl-none text-xs flex items-center gap-1">
+            <div className="bg-[#0c122c] border border-slate-700/60 text-slate-500 px-4 py-2 rounded-2xl rounded-tl-none text-xs flex items-center gap-1 shadow-sm">
               <span className="w-1.5 h-1.5 bg-brand-primary rounded-full animate-bounce"></span>
               <span className="w-1.5 h-1.5 bg-brand-primary rounded-full animate-bounce [animation-delay:0.2s]"></span>
               <span className="w-1.5 h-1.5 bg-brand-primary rounded-full animate-bounce [animation-delay:0.4s]"></span>
@@ -71,13 +71,13 @@ export default function ChatTerminal({ messages, setMessages, isTyping, setIsTyp
       </div>
 
       {/* Chat Input Bar */}
-      <form onSubmit={handleSendMessage} className="flex gap-3 mt-auto">
+      <form onSubmit={handleSendMessage} className="flex gap-3 mt-auto pt-3 border-t border-slate-800/80">
         <input 
           type="text" 
           value={input}
           onChange={(e) => setInput(e.target.value)}
           placeholder="Ask agent about active nodes, latency metrics or crypt layers..." 
-          className="flex-1 bg-[#050918] border border-slate-800/60 rounded-xl px-4 py-3 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-brand-primary/50 transition-colors"
+          className="flex-1 bg-[#040612] border border-slate-700/60 rounded-xl px-4 py-3 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-brand-primary transition-colors shadow-inner"
         />
         <button 
           type="submit" 
