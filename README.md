@@ -11,6 +11,8 @@ This application is built using **React (Vite)** and **Tailwind CSS**.
 - **Features & Adaptive Bento Grid**: Flexible layout grid showcasing technical analytical structures and core platform capabilities that automatically reorganize across screen sizes.
 - **Interactive Chat Terminal**: A custom simulated terminal view built to display dynamic queries and real-time interactive terminal states.
 - **Metrics Dashboard**: Real-time performance indicators, latency graphs, and telemetry statistics.
+- **Enterprise Client Diagnostics**: Real-time live public API integration (`ipwho.is`) fetching live network diagnostics, ISP details, gateway latency, and client system/security telemetry with loading & error states.
+- **Dynamic Search & Filtering**: Instant keyword search and categorical tabs (All, Network, System, Security) to filter telemetry metrics seamlessly.
 - **Pricing Plans**: Transparent enterprise and developer tier structures with sleek card layouts.
 - **About Section**: Comprehensive architectural overview and mission statement of the platform.
 - **Data Ingestion & Contact Portal**: Fully styled input blocks, source submission workflows, and a direct communication interface.
@@ -21,6 +23,7 @@ This application is built using **React (Vite)** and **Tailwind CSS**.
 - **Framework**: React (Vite)
 - **Styling**: Tailwind CSS
 - **Icons**: Lucide React
+- **API Integration**: Asynchronous Fetch API with live data handling
 
 ## 📁 Project Structure
 
@@ -33,6 +36,7 @@ NEXUS-AI/
 │   ├── assets/             # Global visual assets and stylesheet configurations
 │   ├── components/         # Reusable structural UI blocks
 │   │   ├── About.jsx       # Architectural overview and platform mission
+│   │   ├── AIServerMonitor.jsx # Real-time client diagnostics and live API telemetry monitor
 │   │   ├── Button.jsx      # Reusable styled system buttons
 │   │   ├── ChatTerminal.jsx# Interactive intelligence terminal interface
 │   │   ├── Contact.jsx     # Direct communication and inquiry portal
