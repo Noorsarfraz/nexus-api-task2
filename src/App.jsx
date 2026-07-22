@@ -6,9 +6,9 @@ import About from './components/About';
 import Pricing from './components/Pricing';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import AIServerMonitor from './components/AIServerMonitor';
 
 export default function App() {
-  // Page load/refresh hote hi bilkul top par le janay ke liye
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
@@ -32,6 +32,7 @@ export default function App() {
       <main className="w-full flex flex-col gap-16">
         <Hero analyticsData={analyticsData} />
         <Features featuresList={featuresList} />
+        <AIServerMonitor />
         <About />
         <Pricing />
         <Contact />
